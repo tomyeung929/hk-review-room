@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>盤相審核 · 香港生意盤</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+<section id="gate" aria-labelledby="login-title">
+<div class="access-card">
+<div class="access-brand"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#006b5c"/><path d="M8 14V9h6M22 9h6v5m0 8v5h-6m-8 0H8v-5" stroke="#c7f6dd" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="18" r="5.5" stroke="#fff" stroke-width="2.3"/><circle cx="18" cy="18" r="1.8" fill="#fff"/></svg><div>盤相審核<small>BossApp &nbsp; / &nbsp; HKSU</small></div></div>
+<h1 id="login-title">登入私人工作區</h1>
+<p>喺呢部裝置解密報告。檔案同密碼都唔會上載。</p>
+<form id="signin" method="post">
+<div id="sourceBox">
+<label for="source">加密報告檔</label>
+<input id="source" type="file" accept=".html" required>
+<small id="fileHelp">首次使用請選擇 HK-photo-review.html。</small>
+<label class="remember"><input type="checkbox" id="remember">喺呢個瀏覽器保留加密檔</label>
+</div><div id="cached" hidden>已保留加密檔 <button type="button" id="remove">移除</button></div>
+<label for="account">帳戶</label>
+<input id="account" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="100">
+<label for="secret">密碼</label>
+<div class="secret-wrap"><input id="secret" type="password" autocomplete="current-password" required maxlength="256"><button type="button" id="reveal" aria-controls="secret">顯示</button></div>
+<p id="error" role="alert"></p>
+<button aria-live="polite" id="unlock" type="submit">登入</button>
+</form>
+<div class="access-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3M4 10h16v11H4zM12 14v3"/></svg>閒置 15 分鐘後會自動登出</div>
+</div></section>
+
+<script src="vault.js"></script>
+<script src="model.js"></script><script src="app.js"></script><script src="auth.js"></script>
+</body>
+</html>

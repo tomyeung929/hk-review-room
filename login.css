@@ -1,0 +1,21 @@
+#gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:32px 18px;background:radial-gradient(ellipse at 18% 0%,#e0f2ec,transparent 62%),#f4f7f8}
+.access-card{width:min(100%,422px);background:white;border:1px solid #d8e6e3;border-radius:21px;box-shadow:0 20px 60px #153e4010,0 3px 9px #153e4005;padding:36px 38px 27px}
+.access-brand,.access-note{display:flex;align-items:center;gap:12px}
+.access-brand{font-size:19px;font-weight:750;line-height:1.25;color:#13473f}
+.access-brand svg{width:44px;height:44px}
+.access-brand small{display:block;font-size:12px;font-weight:550;margin-top:3px;letter-spacing:.03em;color:var(--muted)}
+#gate h1{margin:30px 0 5px;font-size:25px;letter-spacing:.01em}
+#gate p,.access-note{color:var(--muted);font-size:14px}
+#signin label{display:block;font-weight:650;margin:19px 0 6px}
+#signin input{width:100%;font-size:16px;padding:11px 12px;border:1px solid #c9d7d9;border-radius:9px;background:white}
+#signin input:focus{border-color:var(--jade);outline:3px solid #1479641a}
+.secret-wrap{position:relative}
+#signin #secret{padding-right:66px}
+#reveal{position:absolute;right:5px;top:4px;border:0;background:transparent;color:var(--jade)}
+#gate #error{color:#a72730;font-size:13px;margin-top:10px}
+#gate #error:empty{display:none}
+#unlock{width:100%;margin-top:24px;background:var(--jade);color:white;border:0;min-height:47px;font-size:16px}
+#unlock:hover{background:#005447}
+.access-note{justify-content:center;gap:6px;margin-top:23px;font-size:13px}
+@media(max-width:480px){.access-card{padding:28px 23px 22px}.bar .actions{gap:5px}.bar .actions button{padding:0 7px}.bar .brand{font-size:17px;gap:6px}.bar .brand svg{width:30px}.bar .bare svg{display:none}}
+#signin #source{font-size:13px;padding:8px}#signin label.remember{display:flex;align-items:center;gap:7px;font-size:13px;margin:7px 0}#signin #remember{width:auto;accent-color:var(--jade)}#fileHelp{font-size:13px;color:var(--muted)}#cached{margin-top:14px;color:var(--jade)}#remove{min-height:30px;margin-left:10px}
